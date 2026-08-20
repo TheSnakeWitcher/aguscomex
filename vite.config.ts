@@ -8,10 +8,6 @@ export default defineConfig({
 	plugins: [
 		tailwindcss(),
 		sveltekit({
-            paths: {
-                // base: process.env.NODE_ENV === "production" ? "/sveltekit-gh-pages" : "",
-                base: "/aguscomex",
-            },
 			compilerOptions: {
 				// Force runes mode for the project, except for libraries. Can be removed in svelte 6.
 				runes: ({ filename }) =>
